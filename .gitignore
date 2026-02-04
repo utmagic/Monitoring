@@ -1,0 +1,63 @@
+# 환경 변수 (보안 주의!)
+**/.env
+.env
+.env.local
+.env.production
+**/.encryption_key
+
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+**/.pytest_cache/
+**/.mypy_cache/
+.Python
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node.js
+**/node_modules/
+**/dist/
+**/dist-ssr/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# 로그 파일
+*.log
+**/*.log
+server.log
+
+# 데이터베이스
+*.db
+*.sqlite
+*.sqlite3
+users.db
+
+# SSL 인증서 (로컬 개발용)
+*.pem
+*.key
+*.crt
+*.cer
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# 빌드 산출물
+build/
+dist/
+*.egg
